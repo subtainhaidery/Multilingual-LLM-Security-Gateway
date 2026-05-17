@@ -1,4 +1,4 @@
-# LLM Security Gateway — Final (CSC 262)
+# LLM Security Gateway 
 
 A robust, multilingual pre-model security gateway that protects LLM applications from prompt injection, jailbreaks, PII leakage, and multilingual/paraphrased attacks.
 
