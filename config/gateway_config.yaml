@@ -1,0 +1,26 @@
+# LLM Security Gateway Configuration
+
+detection:
+  rule_threshold: 0.5
+  semantic_threshold: 0.6
+  pii_weight: 0.2
+  secret_weight: 0.3
+  final_risk_block: 0.65
+  final_risk_mask: 0.2
+
+policy:
+  # final_risk = max(rule_score, semantic_score) + pii_weight (if pii) + secret_weight (if secret)
+  block_threshold: 0.65
+  mask_threshold: 0.4
+
+presidio:
+  confidence_threshold: 0.5
+  context_enhancement: true
+
+logging:
+  audit_log_path: "logs/audit.log"
+  level: "INFO"
+
+languages:
+  supported: ["en", "ur", "ko", "ar", "hi"]
+  fallback: "en"
